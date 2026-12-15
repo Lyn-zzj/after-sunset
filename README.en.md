@@ -72,6 +72,6 @@ V10 passed 125 regression checks. During a chase, several police cars could stil
 
 **Lynz · WeChat official account「有效位View」**
 
-Chinese article · 《GPT-6.3 持久模式实测 30 小时：13.4 亿 Token 把单个 HTML 做成一座开放城市》
+Chinese article · [《GPT-6.3 持久模式实测 30 小时：13.4 亿 Token 把单个 HTML 做成一座开放城市》](https://mp.weixin.qq.com/s/L8cbmHVANva4iS1j8mS-Uw)
 
 This repository shares four original playable builds and the experiment notes. The development project, build tools and test scripts remain private. See [Credits](CREDITS.md) and the title screen of each build for third-party attributions and licenses.
