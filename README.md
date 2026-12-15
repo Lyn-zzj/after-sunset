@@ -14,6 +14,8 @@
 
 **用电脑下载上方的 HTML，保存后用桌面 Chrome 打开，点「驶入澄湾」。** 只需一个文件，无需安装或启动服务器。游戏使用中文、键盘和鼠标，需要 WebGL 2。手机上建议先看视频。
 
+**[个人非商业使用许可](LICENSE.md)**　仅供个人免费体验、技术学习与研究。欢迎分享仓库链接。商用、二次发行、重新打包销售或对外部署运营须另获授权。
+
 | 版本 | 单文件下载 | 上下车 | 值得一试 |
 | --- | ---: | :---: | --- |
 | [第十版](https://github.com/Lyn-zzj/after-sunset/releases/tag/v10) | **[356.80 MiB](https://github.com/Lyn-zzj/after-sunset/releases/download/v10/after-sunset-v10.html)** | `F` | 在雨里合篷、坐城铁、拍下电影结尾 |

@@ -6,6 +6,8 @@ Lynz directed and tested the project for 有效位View. GPT-6.3 Astra worked in 
 
 The original project has no blanket open-source license. The following components and assets retain their own terms.
 
+[游戏的个人非商业使用许可 · Personal Noncommercial License for the game](LICENSE.md)
+
 ## 角色与场景 · People and environments
 
 - **V1** · [Casual People by Vinish.dev](https://vinish.dev/free-3d-models/casual-people), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Man in Hoodie, Woman in Denim Jacket, Man in Shorts and Cap, and Woman in Summer Dress. Changes include proportions, animation timing and clothing colors.

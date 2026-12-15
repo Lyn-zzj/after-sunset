@@ -14,6 +14,8 @@ I asked GPT-6.3 Astra in Codex to deliver an explorable city in a single HTML fi
 
 **Download the HTML on a computer, open the saved file in desktop Chrome and click 驶入澄湾 to start.** The game is in Chinese. It requires WebGL 2, a keyboard and a mouse. There is no installer or local server. On a phone, try the video above.
 
+**[Personal Noncommercial License](LICENSE.md)** · Free for personal play, technical learning and research. Please share the repository link. Commercial use, redistribution, repackaging for sale and hosting the game for others require separate permission.
+
 | Build | Download | Enter or exit car | What to try |
 | --- | ---: | :---: | --- |
 | [V10](https://github.com/Lyn-zzj/after-sunset/releases/tag/v10) | **[356.80 MiB](https://github.com/Lyn-zzj/after-sunset/releases/download/v10/after-sunset-v10.html)** | `F` | Close the roof in a downpour, ride the train or photograph a story. |
